@@ -203,6 +203,7 @@ function strankaMapa(filtr) {
     [...RASY, VORUN].map((r) => `<option value="${r.klic}" ${r === jen ? "selected" : ""}>${esc(r.nazev)}</option>`).join("") +
     `</select></label> <span class="pozn">${jen ? "Zvýrazněné jsou sektory, kde má rasa planety." : "Barva patří rase, která má v sektoru nejvíc planet."}</span></p>
     <div class="tabulka"><svg class="mapa" viewBox="0 0 1000 ${MAPA_VYSKA}" aria-label="Mapa sektorů">${dlazdice.join("")}</svg></div>
+    <ul class="legenda" aria-label="Barevná legenda">${[...RASY, VORUN].map((r) => `<li><i style="background:${r.barva}"></i>${odkaz("mapa/" + r.klic, r.nazev)}</li>`).join("")}</ul>
     <p class="pozn">Mimo výřez mapy: ${MIMO_MAPU.map((s) => odkaz("mapa/" + s + pripona, s)).join(", ")}</p>`;
   $("#filtr").onchange = (e) => { location.hash = "#/mapa/" + e.target.value; };
 }
