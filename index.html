@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Příběh Vorun – hádanka</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<nav id="menu" aria-label="Hlavní menu">
+  <a href="#/pribeh">Příběh</a>
+  <a href="#/info">Info</a>
+  <a href="#/hraci">Vesmír</a>
+</nav>
+<main>
+  <div class="submenu">
+    <a href="#/mapa">Mapa</a>
+    <a href="#/hraci">Hráči</a>
+    <a href="#/serazeni">Seřazení ras</a>
+    <a href="#/smlouvy">Smlouvy</a>
+  </div>
+  <div class="rasy" id="rasy"></div>
+  <form id="hledani">
+    <label for="dotaz">Jméno hráče / Název planety:</label>
+    <input id="dotaz" autocomplete="off">
+    <button name="co" value="hrac">Najdi hráče</button>
+    <button name="co" value="planeta">Najdi planetu</button>
+  </form>
+  <div id="obsah"></div>
+  <noscript>Stránka potřebuje zapnutý JavaScript.</noscript>
+</main>
+<script src="js/data.js"></script>
+<script src="js/hadanky.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
